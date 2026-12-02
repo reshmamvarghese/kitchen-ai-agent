@@ -238,4 +238,35 @@ Build and test the Spring Boot backend locally, then connect Telegram notificati
 
 
 
+## Tests and Verification
+
+### Automated tests
+
+Local Maven test execution:
+
+- Result: BUILD SUCCESS
+- Tests run: 11
+- Failures: 0
+- Errors: 0
+
+### Manual API and workflow verification
+
+| Test | Result |
+|---|---|
+| GET /health | Successful |
+| GET /tools/menu | HTTP 200 OK |
+| POST /tools/orders | HTTP 201 Created |
+| GET /tools/orders/{id} | HTTP 200 OK |
+| Order total calculation | Verified |
+| Development payment simulation | Successful |
+| Paid order status retrieval | Verified |
+| Telegram paid-order notification | Received on both phones |
+| Unpaid-order notification suppression | Manually verified |
+
+All tests were performed in the local development environment.
+
+No real customer payments or production WhatsApp integrations have been performed.
+
+
+
 

@@ -1,0 +1,16 @@
+info:
+  name: Simulate Payment
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: http://localhost:8080/dev/orders/0f59c806-a95d-4338-83d2-e33b73a89879/pay
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

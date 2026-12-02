@@ -1,0 +1,36 @@
+info:
+  name: Create Test Order
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:8080/tools/orders
+  headers:
+    - name: X-API-Key
+      value: local-dev-api-key-change-me
+  body:
+    type: json
+    data:
+      {
+        "customerName": "Test Customer",
+        "whatsappNumber": "+910000000000",
+        "station": "SMVT",
+        "trainNumber": "12677",
+        "travelDate": "2027-01-15",
+        "stationArrivalTime": "18:30",
+        "items": [
+          {
+            "itemName": "Chicken Roll",
+            "quantity": 1
+          }
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
