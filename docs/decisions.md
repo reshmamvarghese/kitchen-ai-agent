@@ -61,4 +61,20 @@
 &#x20;  Reason: Business policy has not yet been decided.
 
 
+## 2026-12-02
+
+10. Bruno selected as the API testing tool.
+    Reason: Local collection storage, Git integration and suitability for REST API testing.
+
+11. Telegram bot configured for internal kitchen notifications.
+    Reason: Notify the kitchen team about successfully paid orders.
+
+12. Telegram notifications will be triggered only after the backend confirms successful payment.
+    Reason: Prevent unpaid orders from being treated as confirmed orders.
+
+13. Telegram bot token and group Chat ID will be stored in local environment variables.
+    Reason: Keep credentials and private configuration out of GitHub.
+
+
+
 

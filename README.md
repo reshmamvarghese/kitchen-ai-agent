@@ -199,4 +199,43 @@ Telegram notifications will be tested using real Telegram messages before extern
 Work in progress.
 
 
+## 10. Development Progress
+
+### Milestone 1 — Development Environment
+
+Status: Completed
+
+- Java 21 installed and verified.
+- IntelliJ IDEA installed.
+- Git configured.
+- Private GitHub repository created.
+- Initial project commit pushed.
+
+### Milestone 2 — API Testing and Telegram Setup
+
+Status: Completed
+
+**Bruno**
+- Bruno API client installed.
+- Travellers Food Box API collection created.
+- API requests will be added as backend endpoints are developed.
+
+**Telegram**
+- Telegram bot created using BotFather.
+- Private kitchen group named TFB Orders created.
+- Business owner and kitchen partner added.
+- Notification bot added to the group.
+- Telegram group Chat ID retrieved.
+- Direct Telegram Bot API test successful.
+- Test notification received on both phones.
+
+**Important:** Telegram has been tested independently.
+Spring Boot integration and automatic paid-order notifications are still pending.
+
+### Next Milestone
+
+Build and test the Spring Boot backend locally, then connect Telegram notifications to successful simulated payments.
+
+
+
 
